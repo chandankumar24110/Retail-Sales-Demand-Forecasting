@@ -1,6 +1,6 @@
 # Retail Sales Demand Forecasting
 
-Author: Chandan Kumar | Metro Cash & Carry India Pvt. Ltd.
+Author: Chandan Kumar |
 
 ---
 
